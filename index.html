@@ -12,10 +12,6 @@
 <meta name="theme-color" content="#0d0d0d">
 <link rel="canonical" href="https://shine-consultancy.lu/">
 <link rel="alternate" hreflang="en" href="https://shine-consultancy.lu/">
-<link rel="alternate" hreflang="fr" href="https://shine-consultancy.lu/">
-<link rel="alternate" hreflang="de" href="https://shine-consultancy.lu/">
-<link rel="alternate" hreflang="lb" href="https://shine-consultancy.lu/">
-<link rel="alternate" hreflang="pt" href="https://shine-consultancy.lu/">
 <link rel="alternate" hreflang="x-default" href="https://shine-consultancy.lu/">
 <meta name="geo.region" content="LU">
 <meta name="geo.placename" content="Luxembourg">
@@ -802,7 +798,7 @@ overflow: visible !important;
   </div>
   <div class="hero-text-col">
   <div class="hero-content">
-<h1 class="hero-title" aria-label="SHINE"><span class="shine-letter" style="animation-delay:0.2s">S</span><span class="shine-letter" style="animation-delay:0.5s">H</span><span class="shine-letter" style="animation-delay:0.8s">I</span><span class="shine-letter" style="animation-delay:1.1s">N</span><span class="shine-letter" style="animation-delay:1.4s">E</span></h1>
+<h1 class="hero-title" aria-label="SHINE Stage Confidence® by Monica Semedo, Public Speaking Coaching in Luxembourg"><span class="shine-letter" style="animation-delay:0.2s">S</span><span class="shine-letter" style="animation-delay:0.5s">H</span><span class="shine-letter" style="animation-delay:0.8s">I</span><span class="shine-letter" style="animation-delay:1.1s">N</span><span class="shine-letter" style="animation-delay:1.4s">E</span></h1>
     <p class="hero-sub" style="color:var(--black);">SHINE Stage Confidence&reg;</p>
     <p data-t="hero-by" class="hero-by-line">by Monica Semedo</p>
     <div class="hero-eyebrow" data-i18n="hero-eyebrow" data-en="<span class=&quot;pubspeak-bold&quot;>Public Speaking</span> <span class=&quot;coaching-bold&quot;>Coaching</span> · Luxembourg" data-fr="Coaching en <span class=&quot;coaching-bold&quot;>Prise de Parole</span> · Luxembourg" data-de="<span class=&quot;coaching-bold&quot;>Rede-Coaching</span> · Luxemburg" data-pt="<span class=&quot;coaching-bold&quot;>Coaching</span> em Oratória · Luxemburgo"><span class="pubspeak-bold">Public Speaking</span> <span class="coaching-bold">Coaching</span> · Luxembourg</div>
@@ -1714,6 +1710,7 @@ function setLang(lang) {
   if (!translations[lang]) return;
   window.scrollTo({top:0,behavior:"smooth"});
   currentLang = lang;
+  document.documentElement.lang = lang;
 
   // Update button states
   document.querySelectorAll('.lang-btn').forEach(function(btn) {
